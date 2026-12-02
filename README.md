@@ -7,7 +7,7 @@ Claude Code 技能：把已有的 PowerPoint 重新排版成统一的企业品�
 把本仓库克隆到 Claude Code 的个人技能目录：
 
 ```powershell
-git clone <本仓库地址> "$env:USERPROFILE\.claude\skills\pptx-redesign"
+git clone https://github.com/sjiangs123/SmartSolo-pptx-redesign.git "$env:USERPROFILE\.claude\skills\pptx-redesign"
 ```
 
 更新：
